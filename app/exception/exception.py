@@ -1,0 +1,2 @@
+class DocumentNotSupportedException(Exception):
+    pass
